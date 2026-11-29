@@ -9,9 +9,9 @@
 
 :root {
 
-    --green: #e9111f;
-    --green-dark: #2e8700;
-    --green-light: #eaf7e3;
+--green: #e9111f;
+--green-dark: #2e8700;
+--green-light: #eaf7e3;
 
     --blue: #2563eb;
     --orange: #f59e0b;
@@ -45,7 +45,7 @@ html {
 body {
     font-family: Arial, Helvetica, sans-serif;
     background: #f7f8fa;
-    color: var(--dark);
+    color: var(--red);
 }
 
 
