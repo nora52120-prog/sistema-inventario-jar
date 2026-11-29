@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SISTEMA DE INVENTARIO JAR </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BARRA LATERAL -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-j">J</div>
+            <div>
+                <h2>JAR</h2>
+                <span>INVENTARIO</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+
+            <p class="menu-title">MENÚ PRINCIPAL</p>
+
+            <a href="#inicio" class="menu-item active">
+                <span>⌂</span>
+                Inicio
+            </a>
+
+            <a href="#inventario" class="menu-item">
+                <span>▣</span>
+                Inventario
+            </a>
+
+            <a href="#entradas" class="menu-item">
+                <span>↓</span>
+                Entradas
+            </a>
+
+            <a href="#salidas" class="menu-item">
+                <span>↑</span>
+                Salidas
+            </a>
+
+            <a href="#productos" class="menu-item">
+                <span>▤</span>
+                Productos
+            </a>
+
+            <p class="menu-title">PRODUCCIÓN</p>
+
+            <a href="#produccion" class="menu-item">
+                <span>⚙</span>
+                Producción
+            </a>
+
+            <a href="#reportes" class="menu-item">
+                <span>▥</span>
+                Reportes
+            </a>
+
+            <p class="menu-title">SISTEMA</p>
+
+            <a href="#usuarios" class="menu-item">
+                <span>♙</span>
+                Usuarios
+            </a>
+
+            <a href="#configuracion" class="menu-item">
+                <span>⚙</span>
+                Configuración
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="logout">
+                <span>⇥</span>
+                Cerrar sesión
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+
+        <!-- ENCABEZADO -->
+        <header class="topbar">
+
+            <div>
+                <h1>SISTEMA DE INVENTARIO</h1>
+                <p>Control de materiales y productos JAR</p>
+            </div>
+
+            <div class="user-info">
+                <div class="notification">🔔</div>
+
+                <div class="user-avatar">
+                    HN
+                </div>
+
+                <div class="user-data">
+                    <strong>Administrador</strong>
+                    <span>Usuario del sistema</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- INICIO -->
+        <section id="inicio" class="content-section">
+
+            <div class="welcome">
+                <div>
+                    <h2>Bienvenido al Sistema de Inventario JAR</h2>
+                    <p>
+                        Administra las entradas, salidas, productos e inventario
+                        de la planta de fabricación.
+                    </p>
+                </div>
+
+                <button class="primary-button">
+                    + Nuevo movimiento
+                </button>
+            </div>
+
+
+            <!-- TARJETAS -->
+            <div class="cards">
+
+                <div class="card">
+                    <div class="card-icon blue">▣</div>
+
+                    <div>
+                        <span>Total productos</span>
+                        <h3>128</h3>
+                        <small>Productos registrados</small>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-icon green">↓</div>
+
+                    <div>
+                        <span>Entradas</span>
+                        <h3>45</h3>
+                        <small>Movimientos del mes</small>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-icon orange">↑</div>
+
+                    <div>
+                        <span>Salidas</span>
+                        <h3>32</h3>
+                        <small>Movimientos del mes</small>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-icon purple">⚙</div>
+
+                    <div>
+                        <span>Producción</span>
+                        <h3>51</h3>
+                        <small>Órdenes procesadas</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- CONTENEDOR INFERIOR -->
+            <div class="dashboard-grid">
+
+                <!-- INVENTARIO -->
+                <div class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h3>Inventario reciente</h3>
+                            <p>Últimos movimientos registrados</p>
+                        </div>
+
+                        <button class="link-button">
+                            Ver todos
+                        </button>
+                    </div>
+
+
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Referencia</th>
+                                    <th>Producto</th>
+                                    <th>Densidad</th>
+                                    <th>Cantidad</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Bloque de icopor densidad 8</td>
+                                    <td>Bloque baja densidad</td>
+                                    <td>34.1 kg/m³</td>
+                                    <td>170</td>
+                                    <td>
+                                        <span class="status available">
+                                            Disponible
+                                        </span>
+                                    </td>
+                                </tr>
+
+
+                               
+                                <tr>
+                                    <td>Bloque de icopor densidad 10</td>
+                                    <td>Bloque baja densidad</td>
+                                    <td>42.7 kg/m³</td>
+                                    <td>180</td>
+                                    <td>
+                                        <span class="status available">
+                                            Disponible
+                                        </span>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>Bloque de icopor densidad 12</td>
+                                    <td>Bloque densidad intermedia</td>
+                                    <td>51.2 kg/m³</td>
+                                    <td>190</td>
+                                    <td>
+                                        <span class="status available">
+                                            Disponible
+                                        </span>
+                                    </td>
+                                </tr>
+
+
+                               <tr>
+                                    <td>Bloque de icopor densidad 14</td>
+                                    <td> Bloque densidad alta</td>
+                                    <td>59.7 kg/m³</td>
+                                    <td>190</td>
+                                    <td>
+                                        <span class="status available">
+                                            Disponible
+                                        </span>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ACTIVIDAD -->
+                <div class="panel activity-panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h3>Actividad reciente</h3>
+                            <p>Últimas operaciones</p>
+                        </div>
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-item">
+                            <div class="activity-icon entry">
+                                ↓
+                            </div>
+
+                            <div>
+                                <strong>Entrada registrada</strong>
+                                <p>Materia prima perla grande</p>
+                                <small>Hace 20 minutos</small>
+                            </div>
+                        </div>
+                        
+                            <div>
+                                <strong>Entrada registrada</strong>
+                                <p>Materia prima perla pequeña</p>
+                                <small>Hace 20 minutos</small>
+                            </div>
+                        </div>
+
+
+                        <div class="activity-item">
+                            <div class="activity-icon exit">
+                                ↑
+                            </div>
+
+                            <div>
+                                <strong>Salida registrada</strong>
+                                <p>Bloques para despacho</p>
+                                <small>Hace 1 hora</small>
+                            </div>
+                        </div>
+
+
+                        <div class="activity-item">
+                            <div class="activity-icon production">
+                                ⚙
+                            </div>
+
+                            <div>
+                                <strong>Producción finalizada</strong>
+                                <p>Proceso de corte</p>
+                                <small>Hace 2 horas</small>
+                            </div>
+                        </div>
+
+
+                        <div class="activity-item">
+                            <div class="activity-icon product">
+                                +
+                            </div>
+
+                            <div>
+                                <strong>Producto registrado</strong>
+                                <p>Lámina de icopor</p>
+                                <small>Hace 3 horas</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MÓDULOS -->
+            <div class="modules">
+
+                <h2>Módulos del sistema</h2>
+
+                <div class="module-grid">
+
+                    <div class="module-card">
+                        <div class="module-icon blue">▣</div>
+                        <h3>Inventario</h3>
+                        <p>Consulta y controla las existencias.</p>
+                        <a href="#inventario">Ingresar →</a>
+                    </div>
+
+
+                    <div class="module-card">
+                        <div class="module-icon green">↓</div>
+                        <h3>Entradas</h3>
+                        <p>Registra el ingreso de materiales.</p>
+                        <a href="#entradas">Ingresar →</a>
+                    </div>
+
+
+                    <div class="module-card">
+                        <div class="module-icon orange">↑</div>
+                        <h3>Salidas</h3>
+                        <p>Controla los movimientos de salida.</p>
+                        <a href="#salidas">Ingresar →</a>
+                    </div>
+
+
+                    <div class="module-card">
+                        <div class="module-icon purple">⚙</div>
+                        <h3>Producción</h3>
+                        <p>Controla los procesos de fabricación.</p>
+                        <a href="#produccion">Ingresar →</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INVENTARIO -->
+        <section id="inventario" class="content-section simple-section">
+
+            <h2>Inventario</h2>
+
+            <p>
+                Administración y consulta de productos disponibles
+                en la planta.
+            </p>
+
+            <div class="form-card">
+
+                <h3>Consultar inventario</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Referencia</label>
+                        <input type="text" placeholder="Ej: Bloque de icopor densidad 8">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Producto</label>
+                        <input type="text" placeholder="Nombre del producto">
+                    </div>
+                     <div class="form-group">
+                        <label>cantidad</label>
+                        <input type="number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Densidad</label>
+
+                        <select>
+                            <option>Seleccione</option>
+                            <option>34.1 kg/m³</option>
+                            <option>42.7 kg/m³</option>
+                            <option>51.2 kg/m³</option>
+                            <option>59.7 kg/m³</option>
+                        </select>
+                    </div>
+
+                    <button class="primary-button">
+                        Consultar
+                    
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENTRADAS -->
+        <section id="entradas" class="content-section simple-section">
+
+            <h2>Entradas de inventario</h2>
+
+            <p>
+                Registro de materiales y productos que ingresan al inventario.
+            </p>
+
+            <div class="form-card">
+
+                <h3>Nueva entrada</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Fecha</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Referencia</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Cantidad</label>
+                        <input type="number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Motivo</label>
+                        <select>
+                            <option>Seleccione</option>
+                            <option>Compra</option>
+                            <option>Devolución</option>
+                            <option>Producción</option>
+                        </select>
+                    </div>
+
+                    <button class="primary-button">
+                        Registrar entrada
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SALIDAS -->
+        <section id="salidas" class="content-section simple-section">
+
+            <h2>Salidas de inventario</h2>
+
+            <p>
+                Registro de productos y materiales que salen del inventario.
+            </p>
+
+            <div class="form-card">
+
+                <h3>Nueva salida</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Fecha</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Producto</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Cantidad</label>
+                        <input type="number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Motivo</label>
+
+                        <select>
+                            <option>Seleccione</option>
+                            <option>Venta</option>
+                            <option>Producción</option>
+                            <option>Despacho</option>
+                        </select>
+                    </div>
+
+                    <button class="primary-button">
+                        Registrar salida
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTOS -->
+        <section id="productos" class="content-section simple-section">
+
+            <h2>Productos</h2>
+
+            <p>
+                Administración de referencias y productos terminados.
+            </p>
+
+            <div class="product-grid">
+
+                <div class="product-card">
+                    <h3>bloque de icopor densidad 8</h3>
+                    <p>Referencia:Bloque baja densidad</p>
+                    <strong>50 unidades</strong>
+                </div>
+                <div class="product-card">
+                    <h3>bloque de icopor densidad 10</h3>
+                    <p>Referencia: Bloque baja densidad </p>
+                    <strong>45 unidades</strong>
+                </div>
+                <div class="product-card">
+                    <h3>bloque de icopor densidad 12</h3>
+                    <p>Referencia: Bloque densidad intermedia </p>
+                    <strong>40 unidades</strong>
+                </div>
+                <div class="product-card">
+                    <h3> bloque de icopor densidad 14</h3>
+                    <p>Referencia: Bloque densidad alta</p>
+                    <strong>35 unidades</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCCIÓN -->
+        <section id="produccion" class="content-section simple-section">
+
+            <h2>Producción</h2>
+
+            <p>
+                Control de los procesos de fabricación de productos.
+            </p>
+
+            <div class="production-grid">
+
+                <div class="production-card">
+                    <span>✂</span>
+                    <h3>Corte</h3>
+                    <p>Control del proceso de corte.</p>
+                </div>
+
+                <div class="production-card">
+                    <span>⚙</span>
+                    <h3>CNC</h3>
+                    <p>Control de producción CNC.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORTES -->
+        <section id="reportes" class="content-section simple-section">
+
+            <h2>Reportes</h2>
+
+            <p>
+                Consulta y generación de informes del sistema.
+            </p>
+
+            <div class="report-grid">
+
+                <button class="report-card">
+                    <span>📊</span>
+                    <strong>Reporte de inventario</strong>
+                    <small>Consultar existencias</small>
+                </button>
+
+                <button class="report-card">
+                    <span>📥</span>
+                    <strong>Reporte de entradas</strong>
+                    <small>Consultar movimientos</small>
+                </button>
+
+                <button class="report-card">
+                    <span>📤</span>
+                    <strong>Reporte de salidas</strong>
+                    <small>Consultar movimientos</small>
+                </button>
+
+                <button class="report-card">
+                    <span>⚙</span>
+                    <strong>Reporte de producción</strong>
+                    <small>Consultar producción</small>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- USUARIOS -->
+        <section id="usuarios" class="content-section simple-section">
+
+            <h2>Usuarios</h2>
+
+            <p>
+                Administración de usuarios y roles del sistema.
+            </p>
+
+            <div class="roles">
+
+                <div class="role-card">
+                    <h3>Administrador</h3>
+                    <p>Acceso completo al sistema.</p>
+                </div>
+
+                <div class="role-card">
+                    <h3>Supervisor</h3>
+                    <p>Control de inventario y producción.</p>
+                </div>
+
+                <div class="role-card">
+                    <h3>Operario</h3>
+                    <p>Registro de movimientos autorizados.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONFIGURACIÓN -->
+        <section id="configuracion" class="content-section simple-section">
+
+            <h2>Configuración</h2>
+
+            <p>
+                Configuración general del sistema de inventario.
+            </p>
+
+            <div class="form-card">
+
+                <h3>Información del sistema</h3>
+
+                <div class="configuration">
+
+                    <p>
+                        <strong>Empresa:</strong> Fábrica JAR
+                    </p>
+
+                    <p>
+                        <strong>Sistema:</strong> Sistema de Inventario
+                    </p>
+
+                    <p>
+                        <strong>Versión:</strong> 1.0
+                    </p>
+
+                    <p>
+                        <strong>Estado:</strong>
+                        <span class="status available">
+                            Activo
+                        </span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIE -->
+        <footer class="footer">
+
+            <p>
+                Sistema de Inventario JAR © 2026
+            </p>
+
+            <p>
+                Proyecto académico – Análisis y Desarrollo de Software
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
